@@ -1,0 +1,39 @@
+{
+  "author": "wishsoul",
+  "bugs": {
+    "url": "https://github.com/wishsoul/magpie-agent-freefall/issues"
+  },
+  "description": "Freefall (voice + screen agent for macOS) as a magpie agent: pick any model magpie already maps, Freefall plans through the local gateway.",
+  "files": [
+    "freefall.agent.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/wishsoul/magpie-agent-freefall#readme",
+  "keywords": [
+    "magpie-plugin",
+    "magpie",
+    "freefall",
+    "agent",
+    "computer-use"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "agent": "./freefall.agent.js",
+    "name": "Freefall",
+    "summary": {
+      "en": "Use every provider and subscription mapped in magpie as Freefall's planner model.",
+      "zh": "把 magpie 里已映射的全部供应商与订阅用作 Freefall 的规划模型。"
+    }
+  },
+  "name": "magpie-agent-freefall",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wishsoul/magpie-agent-freefall.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
